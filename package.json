@@ -1,0 +1,16 @@
+{
+  "name": "taha-quran-reader-planning",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": "./src/index.mjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node --env-file-if-exists=.env scripts/serve-demo.mjs",
+    "demo:cli": "node --env-file-if-exists=.env examples/reader-window.mjs"
+  }
+}

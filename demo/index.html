@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مختبر قارئ طه | Taha Quran Reader Lab</title>
+  <link rel="stylesheet" href="/demo/style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <span class="identity"><span class="monogram" aria-hidden="true">طه</span><b data-copy="brand">شبكة طه القرآنية</b></span>
+      <button id="language" type="button" class="lang" lang="en">English</button>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="title">
+        <p class="eyebrow" data-copy="eyebrow">عرض محلي ببيانات تجريبية</p>
+        <h1 id="title" data-copy="title">مختبر تخطيط القارئ</h1>
+        <p class="lede" data-copy="intro">جرّب كيف يحدد القارئ الصفحات اللازمة للعرض الأول، وكيف يصل لرابط بعيد دون تحميل كل الصفحات.</p>
+      </section>
+      <div class="layout">
+        <section class="panel controls" aria-labelledby="controls-title">
+          <h2 id="controls-title" data-copy="controls">إعداد المحاكاة</h2>
+          <form id="settings">
+            <label for="start" data-copy="start">الصفحة المطلوبة أولًا</label>
+            <select id="start" name="start"><option value="2">2</option><option value="4" selected>4</option><option value="6">6</option></select>
+            <label for="target" data-copy="target">هدف الرابط</label>
+            <select id="target" name="target"><option value="" data-copy="none">بدون هدف</option><option value="sample:D" data-copy="near">مرجع تجريبي قريب</option><option value="sample:E" data-copy="far" selected>مرجع تجريبي بعيد</option><option value="sample:missing" data-copy="missing">مرجع تجريبي غير موجود</option></select>
+            <label for="budget" data-copy="budget">أقصى عدد دفعات</label>
+            <select id="budget" name="budget"><option value="2">2</option><option value="4" selected>4</option></select>
+            <button type="submit" data-copy="run" class="primary">شغّل المحاكاة</button>
+          </form>
+        </section>
+        <section class="panel results" aria-labelledby="result-title">
+          <h2 id="result-title" data-copy="result">نتيجة المحاكاة</h2>
+          <div class="metrics">
+            <div><strong id="through" dir="ltr">–</strong><span data-copy="through">آخر صفحة مطلوبة</span></div>
+            <div><strong id="batches" dir="ltr">–</strong><span data-copy="batches">الدفعات المقروءة</span></div>
+          </div>
+          <p id="outcome" role="status" aria-live="polite"></p>
+          <h3 data-copy="timeline">الصفحات التجريبية</h3>
+          <ol id="pages" aria-labelledby="result-title"></ol>
+          <ul class="legend">
+            <li><i class="key required" aria-hidden="true"></i><span data-copy="required">صفحة مطلوبة جرى تحميلها</span></li>
+            <li><i class="key target" aria-hidden="true"></i><span data-copy="targetPage">صفحة المرجع المطلوب</span></li>
+            <li><i class="key" aria-hidden="true"></i><span data-copy="unloaded">صفحة لم تُحمّل</span></li>
+          </ul>
+        </section>
+      </div>
+      <p class="note" data-copy="note">الأرقام والمراجع في العرض مصطنعة للتجربة. لا يوجد نص قرآني أو اتصال بأي خدمة خارجية.</p>
+    </main>
+  </div>
+  <script type="module" src="/demo/main.mjs"></script>
+</body>
+</html>
