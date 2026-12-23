@@ -35,3 +35,4 @@ The caller supplies the adapter and owns transport, authorization, storage, and 
 For adapters that already manage fetching, `mushafWindowLimit` returns the highest page required for the view and `shouldStopMushafPageFetch` checks whether a later page has been seen. A target beyond the opening window extends the limit one page beyond its first page; an unknown target does not mark the window covered.
 
 The core engine has no network or persistence. The localhost demo serves its own synthetic files only. Do not commit production data or credentials. See [contributing](CONTRIBUTING.md), [security reporting](SECURITY.md), [third-party notices](THIRD_PARTY_NOTICES.md), and [MIT license](LICENSE).
+Done.
